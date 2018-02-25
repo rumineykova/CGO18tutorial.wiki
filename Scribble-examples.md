@@ -1,6 +1,6 @@
 ## Scribble examples with recursion 
 
-* ======Rec 1/4=========
+* Rec 1/4
 ```
 rec X {
   choice at A {
@@ -14,7 +14,7 @@ rec X {
 }
 5() from A to B;
 ```
-* ======Rec 2/4=========
+* Rec 2/4
 ```
 rec X {
   choice at A {
@@ -25,7 +25,7 @@ rec X {
   }
 } 
 ```
-* ======Rec 3/4=========
+* Rec 3/4
 ```
 choice at A {
      rec X {
@@ -38,7 +38,7 @@ choice at A {
    2() from B to C;
  }
 ```
-* ======Rec 4/4=========
+* Rec 4/4
 ```
 choice at A {
   rec X {
@@ -51,7 +51,7 @@ choice at A {
    
 } 2() from C to B;
 ```
-*==== Fairness======
+* Fairness
 ``` rec X {
   choice at A {
    1() from A to B;
