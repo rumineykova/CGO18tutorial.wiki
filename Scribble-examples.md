@@ -40,7 +40,7 @@ choice at A {
   4() from C to A;
 }
 ```
-=============Choice 4/4=================
+* Choice 4/4
 ```
 choice at A {
 1() from A to B;
@@ -49,7 +49,7 @@ choice at A {
 3() from A to B;
 }
 ```
-==========Mergeability====================
+* Mergeability
 ``` 
 choice at A {
   1() from A to B;
