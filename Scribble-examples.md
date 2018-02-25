@@ -1,7 +1,8 @@
-//======Scribble protocols Recursion====
+## Scribble examples with recursion 
 
-//======Rec 1/4=========
-```rec X {
+* ======Rec 1/4=========
+```
+rec X {
   choice at A {
     1() from A to B; 
     continue X;
@@ -13,7 +14,8 @@
 }
 5() from A to B;
 ```
-//======Rec 2/4=========
+* ======Rec 2/4=========
+```
 rec X {
   choice at A {
     1() from A to B;
@@ -22,9 +24,9 @@ rec X {
     1() from A to B;
   }
 } 
-
-//======Rec 3/4=========
-
+```
+* ======Rec 3/4=========
+```
 choice at A {
      rec X {
       1() from A to B;
@@ -35,9 +37,9 @@ choice at A {
    2() from A to B;
    2() from B to C;
  }
-
-//======Rec 4/4=========
-
+```
+* ======Rec 4/4=========
+```
 choice at A {
   rec X {
     1() from A to B;
@@ -48,9 +50,9 @@ choice at A {
     2() from A to B;
    
 } 2() from C to B;
-
-//==== Fairness======
- rec X {
+```
+*==== Fairness======
+``` rec X {
   choice at A {
    1() from A to B;
     continue X; 
@@ -59,8 +61,9 @@ choice at A {
     2() from B to C;
   }
 }
-
-//==== Homework======
+```
+* Homework 
+```
 rec X {
   choice at A {
     1() from A to B; 
@@ -71,3 +74,4 @@ rec X {
     5() from C to B;
 } 
 continue X;} 
+```
