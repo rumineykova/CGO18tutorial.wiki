@@ -1,7 +1,7 @@
 //======Scribble protocols Recursion====
 
 //======Rec 1/4=========
-rec X {
+```rec X {
   choice at A {
     1() from A to B; 
     continue X;
@@ -12,7 +12,7 @@ rec X {
 4() from A to B;
 }
 5() from A to B;
-
+```
 //======Rec 2/4=========
 rec X {
   choice at A {
